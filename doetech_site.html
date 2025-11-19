@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoeTech - Conectando Empresas e Escolas</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Configuração do Tailwind para usar a fonte Inter -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                DEFAULT: '#2563EB', // Azul
+                dark: '#1D4ED8'
+              },
+              secondary: {
+                DEFAULT: '#10B981', // Verde
+                dark: '#059669'
+              }
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      /* Adiciona rolagem suave */
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <!-- Cabeçalho -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold text-primary">DoeTech</a>
+            <div class="flex space-x-6">
+                <a href="#como-funciona" class="text-gray-600 hover:text-primary transition duration-300">Como Funciona</a>
+                <!-- ATUALIZADO: Link para a nova página -->
+                <a href="empresa.html" class="text-gray-600 hover:text-primary transition duration-300">Empresas</a>
+                <!-- ATUALIZADO: Link para a nova página -->
+                <a href="escola.html" class="text-gray-600 hover:text-secondary transition duration-300">Escolas</a>
+                <a href="#contato" class="text-gray-600 hover:text-primary transition duration-300">Contato</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Seção Principal (Hero) -->
+    <main>
+        <section class="min-h-[80vh] flex items-center bg-white">
+            <div class="max-w-5xl mx-auto text-center py-20 px-4">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                    Conectando o Futuro da Educação
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
+                    Nossa plataforma une empresas com equipamentos de tecnologia (computadores, tablets, TVs) a escolas públicas que precisam deles.
+                </p>
+                
+                <!-- Botões Principais -->
+                <div class="flex flex-col md:flex-row justify-center gap-6">
+                    <!-- ATUALIZADO: Link para a nova página -->
+                    <a href="empresa.html" class="bg-primary hover:bg-primary-dark text-white font-bold py-4 px-10 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 text-lg">
+                        Sou uma Empresa (Quero Doar)
+                    </a>
+                    <!-- ATUALIZADO: Link para a nova página -->
+                    <a href="escola.html" class="bg-secondary hover:bg-secondary-dark text-white font-bold py-4 px-10 rounded-lg shadow-lg transform hover:scale-105 transition duration-300 text-lg">
+                        Sou uma Escola (Quero Receber)
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Como Funciona -->
+        <section id="como-funciona" class="py-24 bg-gray-50">
+            <div class="max-w-6xl mx-auto px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Como Funciona</h2>
+                <div class="grid md:grid-cols-3 gap-10">
+                    
+                    <!-- Passo 1: Cadastro -->
+                    <div class="text-center p-6 bg-white rounded-lg shadow-lg">
+                        <div class="flex justify-center items-center mb-4">
+                            <svg class="w-16 h-16 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">1. Cadastro</h3>
+                        <p class="text-gray-600">
+                            Empresas e escolas preenchem um formulário simples detalhando o que desejam doar ou o que precisam receber.
+                        </p>
+                    </div>
+                    
+                    <!-- Passo 2: Conexão -->
+                    <div class="text-center p-6 bg-white rounded-lg shadow-lg">
+                        <div class="flex justify-center items-center mb-4">
+                            <svg class="w-16 h-16 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">2. Conexão</h3>
+                        <p class="text-gray-600">
+                            Nossa equipe analisa as necessidades e as ofertas para encontrar a combinação ideal ("match") entre doador e escola.
+                        </p>
+                    </div>
+
+                    <!-- Passo 3: Logística -->
+                    <div class="text-center p-6 bg-white rounded-lg shadow-lg">
+                        <div class="flex justify-center items-center mb-4">
+                            <svg class="w-16 h-16 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 17H6v-2h7v2zM13 13H6v-2h7v2zM13 9H6V7h7v2zM6 21h12.984a2 2 0 001.94-1.515l1.036-4.352A2 2 0 0019.984 13H17M1 3h2v4h16v10h-3M1 7h16"></path></svg>
+                        </div>
+                        <h3 class="text-2xl font-semibold mb-3">3. Doação</h3>
+                        <p class="text-gray-600">
+                            Facilitamos o contato e a logística para que os equipamentos cheguem com segurança e mudem a realidade dos alunos.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário Empresa (Movido para empresa.html) -->
+
+        <!-- Formulário Escola (Movido para escola.html) -->
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="bg-gray-800 text-gray-300 py-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-2xl font-bold text-white mb-3">DoeTech</p>
+            <p class="mb-4">Transformando lixo eletrônico em oportunidade educacional.</p>
+            <p>contato@doetech.com.br</p>
+            <p class="mt-6 text-sm text-gray-500">
+                &copy; 2025 DoeTech. Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script para Rolagem Suave (Opcional, mas melhora a experiência) -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                // Previne o comportamento padrão de clique
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    // Rola suavemente até o elemento
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Script do formulário removido desta página
+    </script>
+
+</body>
+</html>
